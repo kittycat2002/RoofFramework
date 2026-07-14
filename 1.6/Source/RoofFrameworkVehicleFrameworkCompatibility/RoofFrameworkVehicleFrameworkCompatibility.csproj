@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <TargetFramework>net481</TargetFramework>
+        <LangVersion>preview</LangVersion>
+        <OutputPath>../../ModCompatibility/VehicleFramework/Assemblies</OutputPath>
+        <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+        <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+        <Nullable>enable</Nullable>
+        <DebugType>embedded</DebugType>
+        <RootNamespace>RoofFramework</RootNamespace>
+    </PropertyGroup>
+    <ItemGroup>
+        <Publicize Include="Assembly-CSharp:RimWorld.Skyfaller.hasHitRoof" />
+        <Publicize Include="Assembly-CSharp:RimWorld.Skyfaller.HitRoof" />
+    </ItemGroup>
+    <ItemGroup>
+        <PackageReference Include="Krafs.Publicizer" Version="2.3.0" />
+        <PackageReference Include="Krafs.Rimworld.Ref" Version="1.6.*" />
+        <PackageReference Include="Lib.Harmony.Ref" Version="2.3.6" />
+        <Reference Include="Vehicles">
+            <HintPath>Dependencies\Vehicle-Framework\1.6\Assemblies\Vehicles.dll</HintPath>
+            <Private>false</Private>
+        </Reference>
+        <ProjectReference Include="..\RoofFramework.csproj">
+            <Private>false</Private>
+        </ProjectReference>
+    </ItemGroup>
+    <ItemGroup>
+        <Compile Remove="Dependencies\**" />
+        <EmbeddedResource Remove="Dependencies\**" />
+        <None Remove="Dependencies\**" />
+    </ItemGroup>
+</Project>

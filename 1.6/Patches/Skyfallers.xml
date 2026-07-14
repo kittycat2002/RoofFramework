@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<Patch>
+<Operation Class="PatchOperationAdd">
+	<xpath>Defs/ThingDef[defName="PassengerShuttleIncoming" or defName="PassengerShuttleLeaving"]</xpath>
+	<value><size>(3,5)</size></value>
+</Operation>
+</Patch>

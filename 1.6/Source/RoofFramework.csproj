@@ -1,0 +1,30 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <TargetFramework>net481</TargetFramework>
+        <LangVersion>preview</LangVersion>
+        <OutputPath>../Assemblies</OutputPath>
+        <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+        <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+        <Nullable>enable</Nullable>
+        <DebugType>portable</DebugType>
+    </PropertyGroup>
+    <ItemGroup>
+        <Publicize Include="Assembly-CSharp:RimWorld.Skyfaller.hasHitRoof" />
+        <Publicize Include="Assembly-CSharp:RimWorld.Skyfaller.HitRoof" />
+        <Publicize Include="Assembly-CSharp:RimWorld.Designator_AreaNoRoof.justAddedCells" />
+        <Publicize Include="Assembly-CSharp:RimWorld.WorkGiver_BuildRoof.BuildingToTouchToBeAbleToBuildRoof" />
+        <Publicize Include="Assembly-CSharp:RimWorld.JobDriver_AffectRoof.workLeft" />
+        <Publicize Include="Assembly-CSharp:RimWorld.ThingDefGenerator_Buildings.NewBlueprintDef_Thing" />
+        <Publicize Include="Assembly-CSharp:RimWorld.ThingDefGenerator_Buildings.NewFrameDef_Thing" />
+    </ItemGroup>
+    <ItemGroup>
+        <PackageReference Include="Krafs.Publicizer" Version="2.3.0" />
+        <PackageReference Include="Krafs.Rimworld.Ref" Version="1.6.*" />
+        <PackageReference Include="Lib.Harmony.Ref" Version="2.3.6" />
+    </ItemGroup>
+    <ItemGroup>
+        <Compile Remove="RoofFrameworkVehicleFrameworkCompatibility\**" />
+        <EmbeddedResource Remove="RoofFrameworkVehicleFrameworkCompatibility\**" />
+        <None Remove="RoofFrameworkVehicleFrameworkCompatibility\**" />
+    </ItemGroup>
+</Project>

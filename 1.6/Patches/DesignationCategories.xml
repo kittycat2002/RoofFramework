@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Patch>
+    <Operation Class="RoofFramework.LateXmlPatchOperation">
+        <operation Class="PatchOperationConditional">
+            <xpath>Defs/RoofDef/modExtensions/li[@Class="RoofFramework.BuildableRoofModExtension"]</xpath>
+            <match Class="PatchOperationReplace">
+                <xpath>Defs/DesignationCategoryDef[defName="Zone"]/specialDesignatorClasses/li[.="Designator_AreaBuildRoof"]</xpath>
+                <value>
+                    <li>RoofFramework.Designator_AreaBuildCustomRoof</li>
+                </value>
+            </match>
+        </operation>
+    </Operation>
+</Patch>

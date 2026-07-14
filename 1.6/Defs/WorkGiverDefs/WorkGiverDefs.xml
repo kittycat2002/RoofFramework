@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Defs>
+    <WorkGiverDef>
+        <defName>NGXYZ_BuildCustomRoofs</defName>
+        <label>build roofs</label>
+        <giverClass>RoofFramework.WorkGiver_BuildCustomRoof</giverClass>
+        <workType>Construction</workType>
+        <priorityInType>99</priorityInType>
+        <verb>build roof</verb>
+        <gerund>building roof</gerund>
+        <scanThings>false</scanThings>
+        <scanCells>true</scanCells>
+        <requiredCapacities>
+            <li>Manipulation</li>
+        </requiredCapacities>
+        <equivalenceGroup>NGXYZ_BuildRoof</equivalenceGroup>
+    </WorkGiverDef>
+</Defs>
